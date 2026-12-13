@@ -1,0 +1,79 @@
+{
+  "dataset_root": "D:\\Pneumonia Prediction\\dataset_extracted\\chest_xray\\test",
+  "readable_images_before_exact_deduplication": 624,
+  "unreadable_images": 0,
+  "unique_images_after_exact_deduplication": 618,
+  "split_counts": [
+    {
+      "split": "train",
+      "total": 432,
+      "NORMAL": 161,
+      "PNEUMONIA": 271,
+      "pneumonia_fraction": 0.6273148148148148
+    },
+    {
+      "split": "validation",
+      "total": 93,
+      "NORMAL": 35,
+      "PNEUMONIA": 58,
+      "pneumonia_fraction": 0.6236559139784946
+    },
+    {
+      "split": "test",
+      "total": 93,
+      "NORMAL": 35,
+      "PNEUMONIA": 58,
+      "pneumonia_fraction": 0.6236559139784946
+    }
+  ],
+  "selected_backbone": "DenseNet121",
+  "validation_threshold_selected_by_f1": 0.695,
+  "test_metrics": {
+    "accuracy": 0.8924731182795699,
+    "balanced_accuracy": 0.8967980295566502,
+    "precision": 0.9444444444444444,
+    "sensitivity_recall": 0.8793103448275862,
+    "specificity": 0.9142857142857143,
+    "f1": 0.9107142857142857,
+    "roc_auc": 0.9748768472906404,
+    "pr_auc": 0.9841745894299551
+  },
+  "brier_score": 0.06964274184708784,
+  "bootstrap_confidence_intervals": [
+    {
+      "metric": "accuracy",
+      "estimate": 0.8924731182795699,
+      "ci_2.5%": 0.8279569892473119,
+      "ci_97.5%": 0.946236559139785
+    },
+    {
+      "metric": "sensitivity",
+      "estimate": 0.8793103448275862,
+      "ci_2.5%": 0.7894736842105263,
+      "ci_97.5%": 0.9516129032258065
+    },
+    {
+      "metric": "specificity",
+      "estimate": 0.9142857142857143,
+      "ci_2.5%": 0.8064292114695341,
+      "ci_97.5%": 1.0
+    },
+    {
+      "metric": "f1",
+      "estimate": 0.9107142857142857,
+      "ci_2.5%": 0.8505747126436781,
+      "ci_97.5%": 0.9586776859504132
+    },
+    {
+      "metric": "roc_auc",
+      "estimate": 0.9748768472906404,
+      "ci_2.5%": 0.9413765736179529,
+      "ci_97.5%": 0.9966334396597555
+    }
+  ],
+  "limitations": [
+    "Image-level split: patient-level identifiers were unavailable.",
+    "External validation and clinical review are required.",
+    "Image-level bootstrap intervals do not account for patient clustering."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "classes": [
+    "NORMAL",
+    "PNEUMONIA"
+  ],
+  "label_mapping": {
+    "NORMAL": 0,
+    "PNEUMONIA": 1
+  },
+  "image_size": [
+    224,
+    224
+  ],
+  "selected_backbone": "DenseNet121",
+  "decision_threshold": 0.695,
+  "test_metrics": {
+    "accuracy": 0.8924731182795699,
+    "balanced_accuracy": 0.8967980295566502,
+    "precision": 0.9444444444444444,
+    "sensitivity_recall": 0.8793103448275862,
+    "specificity": 0.9142857142857143,
+    "f1": 0.9107142857142857,
+    "roc_auc": 0.9748768472906404,
+    "pr_auc": 0.9841745894299551
+  },
+  "tensorflow_version": "2.20.0",
+  "numpy_version": "1.26.4",
+  "pandas_version": "2.2.2",
+  "python_version": "3.12.7",
+  "seed": 42,
+  "image_level_split": true,
+  "dataset_zip_sha256": "ac20ef51b6c1d8e6fef485e5f0761f2b7d53b87dd7f4438e545075118644bd1b",
+  "warning": "Research/education only. Not validated for clinical diagnosis."
+}

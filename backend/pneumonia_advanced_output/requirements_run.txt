@@ -1,0 +1,7 @@
+# Tested environment versions from this notebook run
+tensorflow==2.20.0
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.7.2
+matplotlib==3.10.6
+Pillow==10.4.0

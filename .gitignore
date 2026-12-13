@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+
+# Dataset
+dataset_extracted/
+*.zip
+
+# Model artifacts
+*.keras
+*.h5
+
+# OS files
+.DS_Store
+Thumbs.db
